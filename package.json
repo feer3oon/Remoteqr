@@ -1,0 +1,1 @@
+{"name":"dama-remote-access","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vercel dev"},"devDependencies":{"vercel":"^39.2.2"}}
